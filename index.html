@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo Hombre | Ropa y Perfumería de Autor</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1045763681203562');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1045763681203562&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        :root {
+            --primary-color: #111111;
+            --accent-color: #bc9c6a;
+            --bg-light: #f9f9f9;
+            --text-dark: #222222;
+            --text-muted: #777777;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: #e0e0e0;
+            margin-bottom: 25px;
+            max-width: 600px;
+        }
+
+        .hero .btn {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+        }
+
+        .hero .btn:hover {
+            background-color: #ffffff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background-color: var(--bg-light);
+            border: 1px solid #eeeeee;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-img-container {
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+        }
+
+        .card-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-category {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: var(--accent-color);
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .card-price {
+            font-size: 16px;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 10px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: block;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .buy-btn:hover {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            border-top: 4px solid var(--accent-color);
+            font-size: 13px;
+        }
+        
+        footer p {
+            color: #999999;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Estilo <span>Hombre</span></div>
+        <nav>
+            <a href="#perfumes">Perfumería</a>
+            <a href="#ropa">Ropa</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Exclusividad y Elegancia</h1>
+        <p>Descubre la selección premium de fragancias internacionales y prendas sofisticadas diseñadas para el hombre moderno.</p>
+        <a href="#perfumes" class="btn">Ver Catálogo</a>
+    </section>
+
+    <div class="container">
+        
+        <!-- SECCIÓN PERFUMERÍA -->
+        <h2 id="perfumes" class="section-title">Alta Perfumería</h2>
+        <div class="grid">
+            
+            <!-- Producto 1 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=500&q=80" alt="Amor Amor Cacharel">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Cacharel</div>
+                        <div class="card-title">Amor Amor Eau De Parfum</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$85.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 85.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=500&q=80" alt="Fakhar Lattafa Oro">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Lattafa</div>
+                        <div class="card-title">Fakhar Lattafa Gold Extract</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$65.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 65.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=500&q=80" alt="Club de Nuit Urban Man">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Armaf</div>
+                        <div class="card-title">Club de Nuit Urban Man Elixir</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$75.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 75.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=500&q=80" alt="Club de Nuit Iconic">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Armaf</div>
+                        <div class="card-title">Club de Nuit Iconic EDP</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$80.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 80.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SECCIÓN ROPA -->
+        <h2 id="ropa" class="section-title">Indumentaria Premium</h2>
+        <div class="grid">
+            
+            <!-- Producto 5 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=500&q=80" alt="Remeras Acanaladas">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Colección Esenciales</div>
+                        <div class="card-title">Remeras de Hilo Fino Acanalado</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$45.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 45.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=500&q=80" alt="Chomba Tejida Blanca">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Tendencia Texturada</div>
+                        <div class="card-title">Chomba de Punto Abierto Off-White</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$55.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 55.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=500&q=80" alt="Conjunto Lino">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Summer Luxury</div>
+                        <div class="card-title">Outfit de Lino: Chomba Soft + Pantalón</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$110.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 110.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=500&q=80" alt="Polos Hugo Boss">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <div class="card-category">Hugo Boss</div>
+                        <div class="card-title">Polos Clásicos Premium</div>
+                    </div>
+                    <div>
+                        <div class="card-price">$90.00</div>
+                        <button class="buy-btn" onclick="fbq('track', 'AddToCart', {value: 90.00, currency: 'USD'}); alert('¡Agregado al carrito!');">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Estilo Hombre. Todos los derechos reservados.</p>
+        <p style="font-size: 11px; margin-top: 5px;">Pixel de Meta activo y rastreando eventos.</p>
+    </footer>
+
+</body>
+</html>
